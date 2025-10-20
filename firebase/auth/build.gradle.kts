@@ -28,7 +28,7 @@ android {
     defaultConfig {
         consumerProguardFiles("consumer-rules.pro")
     }
-    namespace = "dev.atick.firebase.auth"
+    namespace = "com.jyotimoykashyap.firebase.auth"
 }
 
 secrets {

@@ -1,2 +1,2 @@
 # Keep model classes used for deserialization.
--keep class dev.atick.core.preferences.model.** { *; }
+-keep class com.jyotimoykashyap.core.preferences.model.** { *; }

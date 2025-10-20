@@ -22,7 +22,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.atick.firebase.firestore"
+    namespace = "com.jyotimoykashyap.firebase.firestore"
 
     defaultConfig {
         consumerProguardFiles("consumer-rules.pro")

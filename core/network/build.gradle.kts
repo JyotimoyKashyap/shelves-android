@@ -30,7 +30,7 @@ android {
     defaultConfig {
         consumerProguardFiles("consumer-rules.pro")
     }
-    namespace = "dev.atick.core.network"
+    namespace = "com.jyotimoykashyap.core.network"
 }
 
 secrets {

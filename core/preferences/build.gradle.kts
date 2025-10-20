@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.atick.core.preferences"
+    namespace = "com.jyotimoykashyap.core.preferences"
     defaultConfig {
         consumerProguardFiles("consumer-rules.pro")
     }

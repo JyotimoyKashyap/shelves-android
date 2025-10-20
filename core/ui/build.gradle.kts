@@ -20,7 +20,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.atick.core.ui"
+    namespace = "com.jyotimoykashyap.core.ui"
 }
 
 dependencies {

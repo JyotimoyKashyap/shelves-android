@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.atick.core.android"
+    namespace = "com.jyotimoykashyap.core.android"
 }
 
 dependencies {

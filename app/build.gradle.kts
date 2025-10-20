@@ -48,7 +48,7 @@ android {
     defaultConfig {
         versionCode = mVersionCode
         versionName = mVersionName
-        applicationId = "dev.atick.compose"
+        applicationId = "com.jyotimoykashyap.shelves"
     }
 
     signingConfigs {
@@ -66,10 +66,12 @@ android {
 
     buildTypes {
         debug {
+            applicationIdSuffix = ".debug"
             isMinifyEnabled = false
             signingConfig = signingConfigs.getByName("debug")
         }
         release {
+            applicationIdSuffix = ".release"
             isMinifyEnabled = true
             applicationVariants.all {
                 outputs.all {
@@ -106,7 +108,7 @@ android {
         generateLocaleConfig = true
     }
 
-    namespace = "dev.atick.compose"
+    namespace = "com.jyotimoykashyap.shelves"
 }
 
 dependencies {
@@ -135,5 +137,5 @@ dependencies {
 
     // ... LeakCanary
     // TODO: Comment out the following line to disable LeakCanary
-    debugImplementation(libs.leakcanary.android)
+    // debugImplementation(libs.leakcanary.android)
 }

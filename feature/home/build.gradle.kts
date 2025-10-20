@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.atick.feature.home"
+    namespace = "com.jyotimoykashyap.feature.home"
 }
 
 dependencies {

@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.atick.feature.profile"
+    namespace = "com.jyotimoykashyap.feature.profile"
 }
 
 dependencies {
